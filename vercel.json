@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "cd tm-simulator-claude-practical-hopper-ytu6xv && npm install",
+  "buildCommand": "cd tm-simulator-claude-practical-hopper-ytu6xv && npm run build",
+  "outputDirectory": "tm-simulator-claude-practical-hopper-ytu6xv/dist"
+}
